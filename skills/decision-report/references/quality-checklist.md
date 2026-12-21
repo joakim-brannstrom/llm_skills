@@ -27,6 +27,27 @@ evaluation drift). Check every item before delivering.
 - [ ] Unquantified claims where a number exists (sizes, wait times, counts).
 - [ ] Open questions silently resolved instead of marked in the text.
 - [ ] Background section contains facts no criterion or option depends on.
+- [ ] Pro/Con lists padded to equal length, or bullets restating one another in
+      other words.
+- [ ] A "con" that is normal practice, an evaluation-setup artefact, or an
+      unfair comparison (a statistic against a much larger project).
+- [ ] A "pro" that is basic usability hygiene any candidate passes (e.g. "an
+      edit is reversible").
+
+## Wording (neutral, factual — an internal report, not a sales pitch)
+
+- [ ] No idiom or metaphor standing in for a fact: "a filter away" →
+      "trivial to implement: a `needtable` with filter …"; "no container in
+      the loop" → "with no container involved"; "something you switch on" →
+      "a built-in feature".
+- [ ] No advocacy adjectives or adverbs: "clearly ahead" → "ahead", "the
+      decisive difference" → "the main difference", "genuinely strong" →
+      "strong".
+- [ ] No intensifiers with no fact behind them: "outright", "at all",
+      "sharpest".
+- [ ] Claims at the strength of the evidence: a bound is stated as a bound
+      ("days of work"), a preference lives in a scored criterion, not in the
+      prose.
 
 ## Consistency
 
@@ -44,3 +65,8 @@ evaluation drift). Check every item before delivering.
 2. Re-read the leading alternative: could a team start tomorrow with only what
    is written down?
 3. Skim headings + tables only: does the argument survive without the prose?
+4. Re-read the prose for tone: any sentence that reads like a sales pitch —
+   rewrite it as a statement of fact ("is a filter away" → "is trivial to
+   implement with …").
+5. Read every Pro/Con bullet and ask: does this change the choice? Cut
+   hygiene, normal practice, setup facts and restatements.

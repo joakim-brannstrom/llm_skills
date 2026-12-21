@@ -51,6 +51,23 @@ Every evaluation subsection ends with exactly two bullet lists:
 No third list. Neutral observations belong in the verdict heading or the
 Comment column.
 
+Bullet counts are free: fewer or more per side, or an empty side, is correct.
+Never pad to three-and-three. A bullet earns its place only if it is a real
+advantage or a real problem for this decision:
+- not basic usability hygiene that any candidate passes (e.g. "an edit is
+  reversible"),
+- not normal practice in the field (a dependency list a package manager
+  resolves, maintainer approval of PRs, a monorepo layout),
+- not an evaluation-setup artefact (how the evaluator installed or wired the
+  tool: venv, PATH, PYTHONPATH) — turn it into the product fact if there is
+  one,
+- not a statistic compared against a much larger project of a different class
+  (contributor counts next to a 900-author project).
+
+One claim once: check that no bullet restates another in other words, within
+a criterion or across criteria (e.g. a CI flag explained both as Pro and
+Con).
+
 ## Criteria as anchors
 
 The §3 criteria list is the only scoring vocabulary. Reuse the exact criterion
