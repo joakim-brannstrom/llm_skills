@@ -6,14 +6,15 @@ description: >-
   Problem, Background, Evaluation criteria, Alternatives (all scored against the
   same fixed criteria, depth proportional to seriousness), Summary, with the
   recurring grammar of aspect tables, symptom/cause tables, step procedures,
-  verdict headings and paired pro/con bullets. Works for English or Swedish
+  verdict headings and paired pro/con bullets. Wording is neutral and factual
+  (an internal report, not a sales pitch). Works for English or Swedish
   reports. Use when the user asks to write a report, options analysis,
   evaluation document, trade-off study, or a change-of-way-of-working proposal,
   or to structure/rewrite an existing analysis document.
   Triggers on: decision report, analysis report, options analysis, alternatives
   evaluation, evaluation criteria, trade-off study, write report, change
   proposal, decision-report.
-version: 1.0.0
+version: 1.1.0
 ---
 
 # Decision Report
@@ -51,6 +52,13 @@ including "do nothing" — is scored against that same fixed set.
    table covering ALL alternatives.
 7. One heading level per depth. Numbering supports hierarchy, never replaces it.
    Defect list in references/quality-checklist.md.
+8. Write neutral, factual prose: an internal working document, not a sales
+   pitch. State what the evidence shows; no advocacy adjectives, superlatives
+   or idioms standing in for facts. Word list in
+   references/quality-checklist.md.
+9. Do not pad Pro/Con lists: counts are free, an empty side is fine, and every
+   bullet must be a real advantage or a real problem (not hygiene, normal
+   practice or evaluation setup). See references/quality-checklist.md.
 
 ## Workflow
 
