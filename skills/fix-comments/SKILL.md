@@ -7,7 +7,7 @@ description: >-
   fix comments, clean comments, remove comments, comment cleanup, redundant
   comments, outdated comments, doc comments, docstrings, plan artifact
   references, temporal comments.
-version: 1.7.0
+version: 1.7.1
 ---
 
 # Fix Comments Skill
@@ -67,6 +67,11 @@ survives compression. Details: `references/workflow.md`.
 - **Doc comments are not untouchable**: docs-generation is not a keep-reason.
 - **Implementation narration in a doc comment**: the body's steps are not the API.
 - **Silent test changes** or skipping verification on comment-only edits.
+- **Working from a summary**: after a compression, re-read the skill's rules
+  instead of a notes file - a summary keeps only what a grep can check.
+- **Cap as target**: the 5-line cap is a ceiling, not a length - a comment
+  stays 1-2 lines unless it carries distinct facts. Zero scanner hits is
+  not "comments fixed".
 
 ## References
 

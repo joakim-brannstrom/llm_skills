@@ -63,6 +63,14 @@ If the context has been compressed mid-run: re-read `todo.md` and continue at
 the first `[PENDING]`. Done files are already on disk; the report so far is in
 `report.md`.
 
+**Re-read the rules, not a summary of them.** After a compression, open
+`references/decision-rules.md`, `references/doc-comments.md` and the file's
+checklist again before the next edit. A compressed summary or a hand-written
+notes file keeps only what a grep can check: "1-2 lines max" turns into "cap
+at 5", "the doc comment is the caller contract" turns into "delete the IDs",
+and the pass then stops at "the scanner reports no hits". Drive every edit
+from the skill text; treat the 5-line cap as a ceiling, never as the target.
+
 ### Exception: pure mechanical bulk replacement
 
 Only when the change needs **no per-comment judgment** (e.g. renaming a
